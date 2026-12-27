@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "fortnitecraft",
+  "version": "${version}",
+  "name": "FortniteCraft",
+  "description": "Fortnite-inspired shop, V-Bucks currency and pause-menu hub.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.fortnitecraft.FortniteCraft"],
+    "client": ["com.fortnitecraft.FortniteCraftClient"]
+  },
+  "mixins": ["fortnitecraft.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.5",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

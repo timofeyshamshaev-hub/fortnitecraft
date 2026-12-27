@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.fortnitecraft.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["GameMenuScreenMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
